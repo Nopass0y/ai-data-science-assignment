@@ -1,0 +1,15 @@
+requests
+beautifulsoup4
+pandas
+selenium
+webdriver-manager
+torch
+transformers
+tf-keras
+numpy
+scikit-learn
+gradio
+langgraph
+langchain-openai
+pydantic
+python-dotenv
